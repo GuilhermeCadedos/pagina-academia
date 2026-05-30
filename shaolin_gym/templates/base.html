@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Shaolin Gym</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="/static/images/logo.svg" alt="">
+         Health Fit</div>
+    <div class="usuario">
+       🔔 Olá, {{ session["usuario_nome"] }}
+        <h3>Inicio</h3>
+        <h3>Planos</h3>
+        <h3>Conta</h3>
+        <a href="{{ url_for('logout') }}">Sair</a>
+    </div>
+</header>
+
+<div class="layout">
+    <aside>
+        <a class="ativo" href="{{ url_for('aulas') }}">🏠 Início</a>
+        <a href="#">📅 Aulas</a>
+        <a href="#">🗓 Agenda</a>
+        <a href="#">📈 Meu progresso</a>
+        <a href="#">🏅 Certificados</a>
+        <a href="#">👤 Perfil</a>
+        <a href="#">⚙ Configurações</a>
+    </aside>
+
+    <main>
+        {% block conteudo %}{% endblock %}
+    </main>
+</div>
+
+</body>
+</html>

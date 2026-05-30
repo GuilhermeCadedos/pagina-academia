@@ -1,0 +1,285 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+     background-image: linear-gradient(to bottom, #B55598 0%, #4F2543 100%);
+    color: #111;
+}
+
+header {
+    height: 80px;
+    background: #ffffff;
+    color: rgb(117, 113, 113);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 35px;
+}
+header 
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: black;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.usuario {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.usuario h3{
+    color: black;
+    opacity: 55%;
+    font-size: 1rem;
+}
+
+.usuario a {
+    color: rgba(0, 0, 0, 0.541);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.layout {
+    display: flex;
+}
+
+aside {
+    width: 260px;
+    min-height: calc(100vh - 80px);
+    background-image: linear-gradient(to bottom, #B55598 0%, #4F2543 100%);
+    padding: 30px 20px;
+    border-right: 1px solid #ddd;
+}
+
+aside a {
+    display: block;
+    padding: 16px 18px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: #222;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+aside a.ativo,
+aside a:hover {
+    background: #ffe8e8;
+    color: #FEBC2F;
+}
+
+main {
+    flex: 1;
+    padding: 35px;
+}
+
+.topo-pagina {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    
+}
+
+.topo-pagina h1 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.topo-pagina p {
+    color: #000000;
+    font-size: 1rem;
+}
+
+.banner {
+    color: white;
+   
+    border-radius: 14px;
+    
+}
+.banner img{
+    width: 20rem;
+    border-radius: 0.5rem;
+}
+
+.filtros {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.filtros input {
+    width: 350px;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.filtros button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #d80000;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.conteudo-dashboard {
+    display: grid;
+    grid-template-columns: 1fr 330px;
+    gap: 30px;
+}
+
+.card-aula {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 18px;
+    display: grid;
+    grid-template-columns: 210px 1fr 170px;
+    gap: 20px;
+    align-items: center;
+}
+
+.imagem-aula {
+    height: 130px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #e00000, #ffb000);
+}
+
+.info-aula h2 {
+    margin-bottom: 10px;
+}
+
+.info-aula p {
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.tags span {
+    background: #fff0e0;
+    color: #d45b00;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-right: 8px;
+}
+
+.horario {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+}
+
+.horario p {
+    margin: 10px 0;
+}
+
+.horario button,
+.card-proxima button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #d80000;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.painel-direito {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.card-progresso,
+.card-proxima,
+.card-conquistas {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 14px;
+    padding: 22px;
+
+}
+.card-proxima img{
+   margin-bottom: 0.5rem;
+   margin-top: 0.5rem;
+   border-radius: 0.5rem;
+}
+
+
+.circulo {
+    width: 110px;
+    height: 110px;
+    border: 10px solid #d133f8;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    font-weight: bold;
+    margin: 20px auto;
+}
+
+.login-body {
+    background: linear-gradient(135deg, #9042f5, #111);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    width: 360px;
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.login-card h1 {
+    color: #0a0a0a;
+    margin-bottom: 10px;
+}
+
+.login-card p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 14px;
+    background: #9042f5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.erro {
+    background: #ffe1e1;
+    color: #c00000;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}

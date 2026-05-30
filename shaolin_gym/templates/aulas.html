@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+
+<div class="topo-pagina">
+    <div>
+        <h1>Aulas disponíveis</h1>
+        <p>Na health fit as aulas são experiências únicas<br>
+           Só a health fit te proporciona saúde e qualidade de vida, <br> com os melhores profissionais<br>
+           Explore as aulas disponíveis e contínue a jornada saudável
+        </p>
+    </div>
+
+    <div class="banner">
+        <img src="/static/images/image.png" alt="">
+    </div>
+</div>
+
+<form class="filtros" method="GET">
+    <input type="text" name="busca" placeholder="Buscar aulas...">
+    <button type="submit">Filtrar</button>
+</form>
+
+<div class="conteudo-dashboard">
+
+    <section class="lista-aulas">
+        {% for aula in aulas %}
+        <div class="card-aula">
+            <div class="imagem-aula"></div>
+
+            <div class="info-aula">
+                <h2>{{ aula[1] }}</h2>
+                <p>{{ aula[2] }}</p>
+
+                <div class="tags">
+                    <span>{{ aula[4] }}</span>
+                    <span>{{ aula[5] }}</span>
+                </div>
+            </div>
+
+            <div class="horario">
+                <strong>{{ aula[6] }}</strong>
+                <p>{{ aula[7] }}</p>
+                <button>Assistir aula</button>
+            </div>
+        </div>
+        {% endfor %}
+    </section>
+
+    <aside class="painel-direito">
+        <div class="card-progresso">
+            <h3>Seu progresso</h3>
+            <div class="circulo">75%</div>
+            <strong>Muito bem!</strong>
+            <p>Sua vida fit está no caminho</p>
+        </div>
+
+        <div class="card-proxima">
+            <h3>Próxima aula</h3>
+            <img src="/static/images/dancaVentre.svg" alt="teste">
+            <p><strong>Dança do ventre</strong></p>
+            <p>Amanhã - 18:00</p>
+            <button>Participar</button>
+        </div>
+
+        <div class="card-conquistas">
+            <h3>Conquistas recentes</h3>
+            <p>🏵 Primeira aula concluída</p>
+            <p>🔥 Sequência de 3 dias</p>
+            <p>⭐ Mestre em formação</p>
+        </div>
+    </aside>
+
+</div>
+
+{% endblock %}
